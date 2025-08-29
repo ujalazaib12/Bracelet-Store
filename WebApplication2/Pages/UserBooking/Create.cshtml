@@ -1,0 +1,39 @@
+﻿@page
+@model WebApplication2.Pages.UserBooking.CreateModel
+@{
+    ViewData["Title"] = "Booking Form";
+}
+
+<h2>Booking Confirmation Form</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="UserBooking.Name"></label>
+        <input asp-for="UserBooking.Name" class="form-control" />
+        <span asp-validation-for="UserBooking.Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UserBooking.Address"></label>
+        <input asp-for="UserBooking.Address" class="form-control" />
+        <span asp-validation-for="UserBooking.Address" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UserBooking.Email"></label>
+        <input asp-for="UserBooking.Email" class="form-control" />
+        <span asp-validation-for="UserBooking.Email" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UserBooking.ContactNumber"></label>
+        <input asp-for="UserBooking.ContactNumber" class="form-control" />
+        <span asp-validation-for="UserBooking.ContactNumber" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Confirm Booking</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
